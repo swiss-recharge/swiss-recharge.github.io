@@ -9,6 +9,7 @@
 :root{--paper:#f4f6f2;--ink:#17342e;--muted:#405952;--pine:#102f2b;--mint:#c8e9d8;--sky:#e2f0f7;--sky2:#cfe5f1;--accent:#1f5948;--border:#c8d7cf;--white:#fff}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+#ways{scroll-margin-top:1rem}
 body{margin:0;background:var(--paper);color:var(--ink);font:1.125rem/1.72 Arial,sans-serif}
 a{color:inherit;text-underline-offset:.3em}
 a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
@@ -170,8 +171,7 @@ body{padding-bottom:5rem}
       <div class="tier"><strong>€250</strong><span>מימון הסעות לביקור</span></div>
       <div class="tier"><strong>€500+</strong><span>מימון הוצאות לינה ועוד</span></div>
     </div>
-    <!-- יש להחליף את הטקסט בקישור פעיל לאחר קבלת כתובת עמוד התרומה. -->
-    <div class="donate-row"><strong class="btn" aria-disabled="true">לחצו כאן לתרומה</strong><span class="pending">הקישור לתרומה יתווסף בהמשך</span></div>
+    <div class="donate-row"><a class="btn" href="#ways">לחצו כאן לתרומה</a></div>
     <p class="intro">לתרומות מוסדיות או פרטיות שמוכרות לצורכי מס, נא לפנות אליי ישירות.</p>
     <div class="cost">
       <div><strong>כ־3,000 אירו</strong><span>עלות משוערת לאדם</span></div>
@@ -262,15 +262,15 @@ body{padding-bottom:5rem}
         <video controls preload="none" playsinline poster="media/video-poster.jpg" width="480" height="848"><source src="media/video.mp4" type="video/mp4">הדפדפן שלכם לא מציג וידאו.</video>
         <img src="media/photo11.webp" width="747" height="1600" alt="סמל העמותה על ארגז אופנוע של ארגון חברים לרפואה" loading="lazy">
       </div>
-      <div class="ways">
+      <div class="ways" id="ways">
         <p>הפרויקט שלי ייכנס כתחום פעילות נוסף של העמותה. הוא עוסק ביוזמת הפוגה ותמיכה קהילתית, ולא בטיפול נפשי או רפואי.</p>
         <h3>דרכים לתרום</h3>
         <p>לצורך קבלת תרומות מישראל המוכרות לצורכי מס, ישנה אפשרות לתרום דרך עמותת "חברים לרפואה", שעובדת בשותפות עם העמותה השוויצרית:</p>
         <ul>
           <!-- יש להחליף בקישור פעיל לעמוד התרומה של חברים לרפואה. -->
           <li><strong>תרומה מוכרת לצורכי מס דרך "חברים לרפואה"</strong> <span class="pending">· הקישור יעודכן בימים הקרובים</span>, או פנו אליי ישירות.</li>
-          <li><a href="https://3ydbh.app.link/Qa92ZwIKW8b?_p=c71329c79e1c61f0fc1c8cf8" target="_blank" rel="noopener"><strong>לתרומה דרך PayBox</strong></a></li>
-          <li>ניתן להעביר תרומות אליי ישירות בביט.</li>
+          <li><a href="https://links.payboxapp.com/Qa92ZwIKW8b" target="_blank" rel="noopener"><strong>לתרומה דרך PayBox</strong></a></li>
+          <li>ניתן להעביר תרומות ישירות אליי בביט: <a href="tel:+972546884809" dir="ltr"><strong>054-6884809</strong></a></li>
         </ul>
         <p>בכל ערוצי התרומה נא לציין: עבור פרויקט <strong>"שיקום לשורדי יישובי העוטף"</strong>.</p>
         <p>כל התרומות יועברו במלואן לצורך מימון פעילות האירוח.</p>
@@ -279,7 +279,6 @@ body{padding-bottom:5rem}
   </section>
 
   <section class="wrap closing">
-    <p>לתרומה מוסדית מוכרת לצורכי מס, או לתרומה פרטית גבוהה, נא פנו אליי ישירות.</p>
     <p>קהל היעד:</p>
     <ul>
       <li>משפחות חטופים ששוחררו או נרצחו במהלך השבי</li>
@@ -304,6 +303,6 @@ body{padding-bottom:5rem}
   </section>
 </main>
 <footer class="wrap">גיא טובי · רשליקון, שווייץ</footer>
-<a class="btn sticky-donate" href="#donate">אני רוצה לתרום</a>
+<a class="btn sticky-donate" href="#ways">אני רוצה לתרום</a>
 </body>
 </html>
