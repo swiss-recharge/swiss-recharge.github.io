@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A few days of quiet, nature, new experiences and human connection in Switzerland for October 7 survivors from the Gaza border communities. Your donation turns this break into reality.">
+<title>Community recovery for October 7 survivors from the Gaza border communities</title>
+<link rel="alternate" hreflang="he" href="https://swiss-recharge.github.io/">
+<link rel="alternate" hreflang="en" href="https://swiss-recharge.github.io/en/">
+<style>
+:root{--paper:#f4f6f2;--ink:#17342e;--muted:#405952;--pine:#102f2b;--mint:#c8e9d8;--sky:#e2f0f7;--sky2:#cfe5f1;--accent:#1f5948;--border:#c8d7cf;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+#ways{scroll-margin-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.125rem/1.72 Arial,sans-serif}
+a{color:inherit;text-underline-offset:.3em}
+a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+img{max-width:100%;height:auto;display:block}
+.wrap{width:min(100% - 2.5rem,70rem);margin-inline:auto}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(2rem,4.6vw,3.9rem);line-height:1.08;letter-spacing:-.04em}
+h2{font-size:clamp(1.7rem,3.6vw,2.8rem);line-height:1.15;letter-spacing:-.03em}
+h3{font-size:1.23rem;line-height:1.3}
+p+p{margin-block-start:.9rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:bold;padding:.85rem 1.6rem;border-radius:999px;font-size:1.1rem}
+.btn:hover{background:#174536}
+.top{background:var(--pine);color:#fff}
+.top .wrap{min-height:4rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-block:.6rem}
+.top nav a.lang{border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:0 .7rem;text-decoration:none}
+.top nav{display:flex;gap:1.1rem;flex-wrap:wrap;font-size:.94rem}
+.hero{background:linear-gradient(180deg,var(--sky) 0%,var(--sky2) 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:clamp(2rem,5vw,4.5rem);padding-block:clamp(2.6rem,6vw,5.5rem)}
+.hero .lead{margin-block-start:1.2rem;color:var(--muted);max-width:36rem;font-size:1.2rem}
+.hero .lead strong{color:var(--ink)}
+.hero .sub{margin-block:1.4rem 1.6rem;font-weight:bold;max-width:36rem}
+.hero-photos{display:grid;gap:1rem}
+.hero-photos img{border-radius:1rem;box-shadow:0 10px 30px rgba(16,47,43,.15);aspect-ratio:4/3;object-fit:cover;width:100%}
+.facts{background:var(--mint)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-block:1.15rem}
+.facts div{padding-inline:1rem}
+.facts div+div{border-inline-start:1px solid #8eaf9e}
+.facts strong,.facts span{display:block}
+.facts strong{font-size:1.22rem}
+.facts span{font-size:.95rem;color:var(--muted);line-height:1.4}
+.panorama{margin:0;background:#dbe7ee}
+.panorama img{width:100%;aspect-ratio:1600/737;object-fit:cover}
+section{padding-block:clamp(2.5rem,6vw,4.8rem)}
+section+section{border-top:1px solid var(--border)}
+.intro{margin-block-start:.85rem;color:var(--muted);max-width:47rem}
+.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-block-start:1.6rem}
+.tier{background:#fff;border:1px solid var(--border);border-radius:1rem;padding:1.3rem;text-align:center}
+.tier strong{display:block;font-size:2rem;color:var(--accent);line-height:1.1}
+.tier span{display:block;margin-top:.4rem;color:var(--muted)}
+.donate-row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin-block-start:1.6rem}
+.pending{font-size:.95rem;color:var(--muted)}
+.cost{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-block-start:2rem}
+.cost div{background:var(--sky);border-radius:1rem;padding:1.1rem 1.3rem}
+.cost strong{display:block;font-size:1.5rem;color:var(--accent)}
+.cost span{color:var(--muted)}
+.host-note{margin-block-start:1.6rem;max-width:50rem}
+.split{display:grid;grid-template-columns:1.3fr 1fr;gap:1.5rem 3rem;align-items:center}
+.split p{max-width:44rem}
+.split h2{margin-block-end:1rem}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.pair img{border-radius:1rem;aspect-ratio:3/4;object-fit:cover;width:100%}
+.visit{background:#e6eee9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem;margin-block-start:1.55rem}
+.card{background:#fff;border:1px solid var(--border);border-radius:1rem;padding:1.32rem}
+.card p{margin-top:.45rem;color:var(--muted)}
+.route{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1rem;margin-block-start:1.6rem}
+.route article{padding-block:.9rem;border-top:3px solid #517b6a}
+.route p{margin-top:.4rem;color:var(--muted)}
+.budget{display:grid;grid-template-columns:.95fr 1.35fr;gap:1.5rem 3rem;align-items:start}
+.total{display:block;font-size:clamp(2.4rem,5.5vw,4.2rem);line-height:1;color:var(--accent);margin-block:1.25rem .35rem}
+table{width:100%;border-spacing:0;background:#fff;border:1px solid var(--border);border-radius:1rem;overflow:hidden;font-size:1rem}
+caption{text-align:start;font-weight:bold;padding-block-end:.55rem}
+td,th{padding:.65rem .9rem;text-align:start;border-bottom:1px solid var(--border)}
+thead,tfoot{background:#dcece2}
+tfoot th,tfoot td{border-bottom:0;font-weight:bold}
+td:last-child,th:last-child{text-align:end;white-space:nowrap}
+.org{background:var(--pine);color:#fff}
+.org p,.org li{color:#e2f0e9}
+.org-head{display:flex;align-items:center;gap:1.5rem 2rem;margin-block-start:1.6rem}
+.org-logo{flex:none;width:11rem;background:#fff;border-radius:1rem;padding:.6rem}
+.org-name{font-weight:bold;color:#fff}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;margin-block-start:1.6rem}
+.people div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:1rem;padding:1rem 1.2rem}
+.people ul{margin:.3rem 0 0;padding-inline-start:1.1rem}
+.org .pending{color:#b9d3c7}
+.ways{margin-block-start:2rem;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:1rem;padding:1.3rem 1.5rem;max-width:52rem}
+.ways h3{color:#fff;margin-block:1.2rem .4rem}
+.ways ul{margin:.6rem 0;padding-inline-start:1.2rem}
+.ways li{margin-block:.35rem}
+.ways a{color:var(--mint)}
+.media-row{display:grid;grid-template-columns:repeat(2,minmax(0,19rem));gap:1rem;margin-block-start:2rem;align-items:start}
+.media-row img,.media-row video{width:100%;height:auto;border-radius:1rem;background:#000}
+.media-row img{aspect-ratio:9/16;object-fit:cover}
+.media-row video{aspect-ratio:9/16}
+.closing h2{margin-block-end:1rem}
+.closing ul{margin:.6rem 0 0;padding-inline-start:1.2rem}
+.big{font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:bold;line-height:1.35;margin-block-start:2rem;color:var(--accent)}
+.sign{margin-block-start:1.2rem;font-weight:bold}
+.gallery{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:1rem;margin-block-start:2rem}
+.gallery img{border-radius:1rem;width:100%;height:100%;aspect-ratio:1;object-fit:cover}
+.faq details{background:#fff;border:1px solid var(--border);border-radius:1rem;padding:1rem 1.2rem;margin-block-start:.8rem}
+.faq summary{cursor:pointer;font-weight:bold;font-size:1.12rem}
+.faq details p{margin-top:.6rem;color:var(--muted)}
+footer{padding-block:1.2rem 1.6rem;font-size:.95rem;color:var(--muted)}
+.sticky-donate{display:none}
+@media(max-width:820px){
+.tiers{grid-template-columns:1fr 1fr}
+.facts .wrap{grid-template-columns:1fr 1fr;row-gap:.9rem}
+.facts div:nth-child(3){border-inline-start:0}
+}
+@media(max-width:680px){
+.hero .wrap,.split,.budget,.cost{grid-template-columns:1fr}
+.media-row{grid-template-columns:1fr 1fr}
+.hero-photos{grid-template-columns:1fr 1fr}
+.facts .wrap{width:min(100% - 1rem,70rem)}
+.facts div{padding-inline:.55rem}
+.facts strong{font-size:1.02rem}
+.facts span{font-size:.88rem}
+.panorama{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.panorama img{width:auto;height:15rem;max-width:none}
+.org-head{flex-direction:column;align-items:flex-start}
+.gallery{grid-template-columns:1fr 1fr}
+.gallery img:nth-child(2){grid-column:1/-1;order:-1;aspect-ratio:16/9}
+.sticky-donate{display:block;position:fixed;inset-inline:1rem;bottom:1rem;z-index:10;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+body{padding-bottom:5rem}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <strong>Community recovery for October 7 survivors from the Gaza border communities</strong>
+    <nav aria-label="Page navigation"><a href="#donate">How to give</a><a href="#about">About me</a><a href="#visit">The visit</a><a href="#org">The foundation</a><a href="#faq">FAQ</a><a href="../" lang="he" class="lang">עברית</a></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>A moment to breathe for those who lived through the impossible</h1>
+      <p class="lead">A few days of quiet, nature, new experiences and human connection for October 7 survivors from the communities near the Gaza border.</p>
+      <p class="lead"><strong>Your donation turns this break into reality.</strong> Help fund visits by small groups to Switzerland.</p>
+      <p class="sub">Flights, accommodation, meals, transport and activities – all organized and funded.</p>
+      <a class="btn" href="#donate">I want to take part</a>
+    </div>
+    <div class="hero-photos">
+      <img src="../media/photo7.webp" width="1100" height="825" alt="Golden sunset over the water, a ship and mountains in the mist">
+      <img src="../media/photo10.webp" width="1100" height="825" alt="A visiting group in Lucerne, with the Chapel Bridge and mountains behind them">
+    </div>
+  </div>
+</div>
+
+<div class="facts">
+  <div class="wrap">
+    <div><strong>4–6 people</strong><span>per group</span></div>
+    <div><strong>Every 8–10 weeks</strong><span>planned frequency</span></div>
+    <div><strong>Zurich area</strong><span>base for the stay and day trips</span></div>
+    <div><strong>All inclusive</strong><span>Flights, transfers, visits, activities and meals – all organized and funded</span></div>
+  </div>
+</div>
+
+<figure class="panorama"><img src="../media/photo6.webp" width="1600" height="737" alt="Panorama of a mountain lake among snowy peaks in Switzerland"></figure>
+
+<main>
+  <section class="wrap" id="donate">
+    <h2>Every donation brings the next visit closer</h2>
+    <div class="tiers">
+      <div class="tier"><strong>€50</strong><span>A contribution</span></div>
+      <div class="tier"><strong>€100</strong><span>Funds meals</span></div>
+      <div class="tier"><strong>€250</strong><span>Funds transport for a visit</span></div>
+      <div class="tier"><strong>€500+</strong><span>Funds accommodation and more</span></div>
+    </div>
+    <div class="donate-row"><a class="btn" href="#ways">Click here to donate</a></div>
+    <p class="intro">For institutional or private donations that are tax-deductible, please contact me directly.</p>
+    <div class="cost">
+      <div><strong>About €3,000</strong><span>estimated cost per person</span></div>
+      <div><strong>4–6</strong><span>planned number of participants</span></div>
+      <div><strong>About €11,000</strong><span>estimated cost of a visit for 4 people</span></div>
+    </div>
+    <p class="host-note">The host takes care of every detail of the visit: from planning the trip, meeting the visitors at the airport and accompanying them personally throughout their stay, to responding to any need that comes up.</p>
+  </section>
+
+  <section class="wrap split" id="about">
+    <div>
+      <h2>Who I am and why I started this</h2>
+      <p>My name is Guy Tovi.</p>
+      <p>I was born and raised in Beer Sheva, and for more than a decade I have lived near Zurich.</p>
+      <p>Since October 7 I have been looking for a way to contribute personally and meaningfully to the people and communities who were hurt. I decided to open my home, give my time and use my knowledge of Switzerland, so that survivors can get away for a few days of respite, new experiences and wholehearted hospitality.</p>
+      <p>I will take care of every detail, from the flight out to the return home.</p>
+      <p><strong>I invite you to become partners in this initiative ❤️</strong></p>
+    </div>
+    <div class="pair">
+      <img src="../media/photo8.webp" width="1100" height="1065" alt="Guy Tovi">
+      <img src="../media/photo5.webp" width="1100" height="825" alt="Guy Tovi on the shore of Lake Zurich">
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <h2>What the visit looks like</h2>
+      <p class="intro">The idea is to host small groups in the Zurich area. Before they arrive, I will plan accommodation and activities with each group according to what suits them, including free time and rest.</p>
+      <div class="cards">
+        <article class="card"><h3>From planning the trip to the flight home</h3><p>I will plan the trip together with the visitors from the very beginning, meet them at the airport, and accompany and guide them throughout the visit until they fly back home.</p></article>
+        <article class="card"><h3>Meals and outings</h3><p>I will take care of all meals and breaks during the stay, from a simple breakfast to a local Swiss culinary experience. I will also arrange entrance tickets, train tickets and route planning, and I will be available to change the plan and help with anything that comes up during the visit.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="places">
+    <h2>A few examples of what we can do</h2>
+    <p class="intro">Some of the options in the initial plan. Each group can choose what suits them.</p>
+    <div class="route">
+      <article><h3>The Lake Zurich area</h3><p>A boat trip on the lake, relaxing on the beaches, thermal baths, and visits to museums of art and chocolate, the FIFA Museum, the Swiss National Museum and more.</p><p>Kayaking, SUP and more.</p></article>
+      <article><h3>A day trip to Lucerne</h3><p>A walk through the old town and a visit to the Swiss Museum of Transport.</p></article>
+      <article><h3>A day in nature and the mountains</h3><p>About an hour's drive to the peaks, with breathtaking views, a cable car ride and the option of hiking.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap budget" id="budget">
+    <div>
+      <h2>What it takes to fund a visit</h2>
+      <strong class="total">About €3,000</strong>
+      <p>Estimate per person for a visit of about five days, including the flight and a shared double room in a 3–4 star hotel near the host or in central Zurich.</p>
+    </div>
+    <table>
+      <caption>Estimate per person, in euros</caption>
+      <thead><tr><th scope="col">Expense</th><th scope="col">Amount</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Return flight to Zurich</th><td>550</td></tr>
+        <tr><th scope="row">Accommodation</th><td>500</td></tr>
+        <tr><th scope="row">Public transport</th><td>200</td></tr>
+        <tr><th scope="row">Activities and entrance fees</th><td>450</td></tr>
+        <tr><th scope="row">Meals</th><td>800</td></tr>
+        <tr><th scope="row">Drinks, taxis and other expenses</th><td>500</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row">Total</th><td>3,000</td></tr></tfoot>
+    </table>
+  </section>
+
+  <section class="org" id="org">
+    <div class="wrap">
+      <h2>Your donation is in good hands</h2>
+      <div class="org-head">
+        <figure class="org-logo"><img src="../media/logo.png" width="360" height="327" alt="Logo of the Committee Für Israelischer Kriegsgeschädigte, Switzerland"></figure>
+        <div>
+          <p>The activity and the funds will be managed by a recognized, registered Swiss foundation:</p>
+          <p class="org-name"><span lang="de">Committee Für Israelischer Kriegsgeschädigte, Switzerland</span><br><span lang="he" dir="rtl">"הקרן למען נפגעי מלחמות ישראל"</span></p>
+        </div>
+      </div>
+      <p style="margin-block-start:1.4rem">The Swiss foundation hosts groups from the Israeli organizations "Haverim LaRefuah" (Friends for Health), "Or LaMishpachot" and "Bishvilech".</p>
+      <p>For more than 30 years the foundation has hosted groups of wounded soldiers and bereaved families. Since October 7 it has begun hosting young men suffering from post-traumatic stress disorder (PTSD), and one group of young women married to men who suffer from PTSD.</p>
+      <div class="people">
+        <div><strong>Chairman of the foundation</strong><p>Dr. Israel Breslauer</p></div>
+        <div><strong>Project manager and group host</strong><p>Hania Breslauer</p></div>
+        <div><strong>Other members of the foundation</strong><ul><li>Roger Harnung</li><li>Tali Kessler</li><li>Bruria Schopig</li></ul></div>
+      </div>
+      <p style="margin-block-start:1.4rem"><a href="../media/tachles-article.pdf" target="_blank" rel="noopener"><strong>Read the article about hosting wounded soldiers, featuring Hania and Israel</strong></a> <span class="pending">· tachles magazine, in German (PDF)</span></p>
+      <!-- Replace with a live link to the foundation's website. -->
+      <p><strong>The foundation's website</strong> <span class="pending">· currently being renovated; documentation of the visits will be posted there soon</span></p>
+      <div class="media-row">
+        <video controls preload="none" playsinline poster="../media/video-poster.jpg" width="480" height="848"><source src="../media/video.mp4" type="video/mp4">Your browser does not support video.</video>
+        <img src="../media/photo11.webp" width="747" height="1600" alt="The foundation's logo on a Haverim LaRefuah scooter box" loading="lazy">
+      </div>
+      <div class="ways" id="ways">
+        <p>My project will become an additional area of the foundation's activity. It is a respite and community support initiative, not psychological or medical treatment.</p>
+        <h3>Ways to give</h3>
+        <p>For tax-deductible donations from Israel, you can give through the Israeli nonprofit "Haverim LaRefuah", which works in partnership with the Swiss foundation:</p>
+        <ul>
+          <!-- Replace with a live link to the Haverim LaRefuah donation page. -->
+          <li><strong>Tax-deductible donation (Israel) through "Haverim LaRefuah"</strong> <span class="pending">· link coming in the next few days</span>, or contact me directly.</li>
+          <li><a href="https://links.payboxapp.com/Qa92ZwIKW8b" target="_blank" rel="noopener"><strong>Donate with PayBox</strong></a> <span class="pending">(Israel)</span></li>
+          <li>You can send donations directly to me with Bit <span class="pending">(Israel)</span>: <a href="tel:+972546884809"><strong>+972 54-688-4809</strong></a></li>
+        </ul>
+        <p>Whichever channel you use, please mark your donation: for the project <strong>"Recovery for survivors of the Gaza border communities"</strong>.</p>
+        <p>All donations go in full to funding the hosting activity.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap closing">
+    <p>Who the project is for:</p>
+    <ul>
+      <li>Families of hostages who were released or who were murdered in captivity</li>
+      <li>Families of those murdered in the October 7 massacre</li>
+    </ul>
+    <p class="big">Let's help those who went through the worst of all to cope and to live.<br>Not just donors. Partners on the way.</p>
+    <p class="sign">Thank you,<br>Guy Tovi</p>
+    <div class="gallery">
+      <img src="../media/photo3.webp" width="1100" height="825" alt="Colorful yoga mats on a wooden deck facing Lake Zurich" loading="lazy">
+      <img src="../media/photo4.webp" width="1600" height="852" alt="Panorama of a snowy slope with a view of the valley and the Alps" loading="lazy">
+      <img src="../media/photo9.webp" width="1024" height="1024" alt="A Haverim LaRefuah group at Zurich airport" loading="lazy">
+    </div>
+  </section>
+
+  <section class="wrap faq" id="faq">
+    <h2>Questions and answers</h2>
+    <details><summary>Who can take part in the visits?</summary><p>October 7 survivors from the communities near the Gaza border, in coordination with the communities.</p></details>
+    <details><summary>Who funds the visit?</summary><p>You! Our donors. You can send donations directly to Guy Tovi, the host, or through the PayBox account – the money goes in full to the Swiss foundation.</p><p>For a tax-deductible donation, you can give through the Haverim LaRefuah nonprofit or directly to the Swiss foundation.</p></details>
+    <details><summary>Can I donate a small amount?</summary><p>Absolutely. Every donation helps fund the project.</p></details>
+    <details><summary>Can I donate from outside Israel?</summary><p>Absolutely.</p></details>
+    <details><summary>How will I know what was done with my donation?</summary><p>Photos and updates about the activity will be published from time to time on the foundation's website.</p></details>
+  </section>
+</main>
+<footer class="wrap">Guy Tovi · Rüschlikon, Switzerland</footer>
+<a class="btn sticky-donate" href="#ways">I want to donate</a>
+</body>
+</html>
